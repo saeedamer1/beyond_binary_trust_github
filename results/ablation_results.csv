@@ -1,0 +1,13 @@
+dataset,variant,expert_mae,expert_rmse,overall_mae,overall_rmse
+FilmTrust,V1: Uniform,0.67463,0.873077,0.616448,0.802487
+FilmTrust,V2: Reliability only,0.674575,0.87312,0.616442,0.802492
+FilmTrust,V3: Popularity only,0.674766,0.873073,0.616463,0.802488
+FilmTrust,"V4: Full model (alpha=0.00, gamma=1.00)",0.674575,0.87312,0.616442,0.802492
+Ciao,V1: Uniform,0.726008,0.950514,0.734948,0.965833
+Ciao,V2: Reliability only,0.725987,0.950487,0.734942,0.965827
+Ciao,V3: Popularity only,0.726012,0.95052,0.734949,0.965835
+Ciao,"V4: Full model (alpha=0.00, gamma=1.00)",0.725987,0.950487,0.734942,0.965827
+Epinions,V1: Uniform,0.802606,1.062845,0.811104,1.062738
+Epinions,V2: Reliability only,0.801426,1.060971,0.810726,1.062136
+Epinions,V3: Popularity only,0.807277,1.070225,0.812604,1.065116
+Epinions,"V4: Full model (alpha=0.00, gamma=1.00)",0.801426,1.060971,0.810726,1.062136
